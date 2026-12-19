@@ -1,0 +1,4 @@
+Model,False Positives,False Negatives
+Majority Class Baseline,0,2526
+Logistic Regression,14,2
+Random Forest,5,1

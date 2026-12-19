@@ -1,3 +1,6 @@
+
+###  Assignment 3  ###
+
 import os
 import ast
 import numpy as np

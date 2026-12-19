@@ -1,15 +1,15 @@
-# Ignore large raw dataset files 
-data/*.csv
-!data/HDFS.log_templates.csv
-data/*.npz
-data/*.npy
-data/*.zip
-data/*.log
-
-# Python & Jupyter artifacts
+# Python / Jupyter
 __pycache__/
-*.py[cod]
+*.pyc
 .ipynb_checkpoints/
-.venv/
+
+# Virtual environments & secrets
 venv/
-.DS_Store
+.env
+
+# Raw datasets & generated archives/models
+data/*.csv
+data/*.log
+data/*.npz
+*.zip
+results/models/*.pkl
